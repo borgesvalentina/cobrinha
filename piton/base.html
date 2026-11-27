@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block titulo %}Jogo da Cobrinha{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <a href="{{ url_for('inicio') }}">Jogo</a>
+        <a href="{{ url_for('regras') }}">Regras</a>
+    </nav>
+
+    {% block conteudo %}{% endblock %}
+
+    {% block scripts %}{% endblock %}
+
+</body>
+</html>

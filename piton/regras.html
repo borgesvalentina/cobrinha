@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    
+
+    <h1>Regras</h1>
+
+    <ul class="regras">
+        <li>Use as setas do teclado para mover a cobra.</li>
+        <li>Coma a comida vermelha para crescer e ganhar 1 ponto.</li>
+        <li>Se bater na parede, você perde.</li>
+        <li>Se bater no próprio corpo, você perde.</li>
+        <li>Clique em "Reiniciar Jogo" para jogar de novo.</li>
+    </ul>
+
+    <a href="{{ url_for('inicio') }}" class="reiniciar botao-link">Voltar ao jogo</a>
+</body>
+</html>
+
